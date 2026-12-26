@@ -1,0 +1,1 @@
+const q=[...document.querySelectorAll(".q")],m=matchMedia("(min-width:801px)");function set(b,o){b.setAttribute("aria-expanded",o);b.nextElementSibling.hidden=!o}q.forEach(b=>{set(b,false);b.onclick=()=>{const o=b.getAttribute("aria-expanded")!=="true";q.forEach(x=>set(x,false));set(b,m.matches||o)}});if(q.length){set(q[0],true)}
